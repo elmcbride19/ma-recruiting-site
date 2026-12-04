@@ -497,8 +497,8 @@ body {
 /* PHOTO POSITIONING */
 
 .photo-Jarrett {
-  transform: scale(2.4) translateX(-1.5%);
-  transform-origin: center 19%;
+  transform: scale(2.4) translateX(2%);
+  transform-origin: center 10%;
 }
 
 .photo-Jarrett2 {
@@ -512,24 +512,28 @@ body {
 }
 
 .photo-Caleb {
-  transform: scale(2.7) translateX(0.5%);
-  transform-origin: center 15%;
+  transform: scale(2.8) translateX(-1.5%);
+  transform-origin: center 20%;
 }
 .photo-Knox {
-  transform: scale(2.5) translateX(-1.5%);
-  transform-origin: center 21%;
+  transform: scale(2.3) translateX(.5%);
+  transform-origin: center 15%;
 }
 
 .photo-Reid {
-  transform: scale(2.4) translateX(1%);
-  transform-origin: center 13%;
+  transform: scale(2.4) translateX(-.5%);
+  transform-origin: center 23%;
 }
 
 .photo-Ali {
-  transform: scale(2.5) translateX(1%);
-  transform-origin: center 27%;
+  transform: scale(2.5) translateX(-1.5%);
+  transform-origin: center 20%;
 }
 
+.photo-JaBarie {
+  transform: scale(2.2) translateX(-1%);
+  transform-origin: center 8%;
+}
 .photo-up {
   object-position: center 10%;
 }
