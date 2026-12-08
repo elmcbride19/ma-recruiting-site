@@ -534,6 +534,14 @@ body {
   transform: scale(2.2) translateX(-1%);
   transform-origin: center 8%;
 }
+.photo-Finley {
+  transform: scale(2.3) translateX(3.12%);
+  transform-origin: center 10%;
+}
+.photo-Jashawn {
+  transform: scale(1) translateX(-1%);
+  transform-origin: center 8%;
+}
 .photo-up {
   object-position: center 10%;
 }
