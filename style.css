@@ -542,6 +542,10 @@ body {
   transform: scale(1) translateX(-1%);
   transform-origin: center 8%;
 }
+.photo-DJ {
+  transform: scale(1) translateX(-1%);
+  transform-origin: center 8%;
+}
 .photo-up {
   object-position: center 10%;
 }
